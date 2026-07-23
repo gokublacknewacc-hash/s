@@ -1,0 +1,7 @@
+[
+  "tests/test_config.py::test_config_roundtrip",
+  "tests/test_input.py::test_emergency_stop",
+  "tests/test_input.py::test_injected_state_is_tracked_and_released",
+  "tests/test_keys.py::test_letters_and_function_keys",
+  "tests/test_keys.py::test_space_aliases"
+]
